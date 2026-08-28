@@ -4,21 +4,7 @@ edition = "2024"
 version = "0.1.0"
 description = "CLI: Move Files based on patterns"
 categories = ["command-line-utilities", "development-tools"]
-keywords = [
-    "cli",
-    "file management",
-    "file mover",
-    "file transfer",
-    "batch move",
-    "pattern matching",
-    "glob",
-    "regex",
-    "toml",
-    "automation",
-    "configurable",
-    "workflow",
-    "file organization",
-]
+keywords = [ "cli", "glob", "regex", "workflow", "automation"]
 repository = "https://github.com/c0b23092db/tenni"
 readme = "README.md"
 license = "MIT"
